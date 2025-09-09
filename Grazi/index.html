@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página HTML com CSS</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo á minha página</h1>
+        <nav>
+            <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="sobre">
+      <h2>Sobre Nós</h2>
+      <p>Somos uma equipe dedicada a fornecer conteúdos de qualidade.</p>
+        </section>
+        <section id="servicos">
+        <h2>Nossos Serviços</h2>
+        <div class="servico-container">
+        <div class="servico">
+        <i class="fas fa-code"></i>
+        <h3>Desenvolvimento Web</h3>
+        <p>Criamos site modernos, responsivos e otimizados para SEO</p>
+        </div>
+       <div class="servico">
+       <i class="fas fa-paint-brush"></i>
+       <h3>Desing Gráfico</h3>
+    <p>Elaboração de identidades visuais impactantes e criativas.</p>
+</div>
+<div class="servico">
+    <i class="fas fa-chart-line"></i>
+     <h3>Consultoria Digital</h3>
+     <p>Ajudamos sua empresa a crescer no mundo digital com estratégias eficazes.</p>
+</div>
+        </div>
+        </section>
+<section id="contato">
+<h2>Contato</h2>
+<div class="contato-container">
+<div class="contato-info">
+<p><i class="fas fa-map-marker-alt"></i> Rua Exemplo, 123 - Cidade</p>
+<p><i class="fas fa-envelope"></i> contato@exemplo.com</p>
+<p><i class="fas fa-phone"></i> (99) 99999-9999</p>
+</div>
+<form>
+    <div class="input-group">
+    <label for="nome"><i class="fas fa-user"></i></label>
+    <input type="text" id="nome" name="nome" placeholder="Seu Nome" required>
+    </div>
+    <div class="input-group"> 
+<label for="mensagem"><i class="fas fa-comment"></i></label>
+<textarea id="mrsnagem" name="mensagem" placeholder="Sua Mensagem" required></textarea>
+    </div>
+    <button type="submit"><i class="fas fa-paper-plane"></i>Enviar</button>
+</form>
+</div>
+</section>
+    </main>
+    <footer>
+        <p>&copy; 2025 - Todos os direitos resevados.</p>
+    </footer>
+</body>
+</html>
